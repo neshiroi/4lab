@@ -1,0 +1,5 @@
+cpp/build/
+*.o
+*.obj
+*.exe
+*.out
